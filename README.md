@@ -420,3 +420,5 @@ flutter run -d android
 Note: the "Auto-update" toggle in Settings is stored on-device but doesn't
 change behaviour yet — it's a placeholder for a feature planned in a later
 phase.
+
+Proprietary software. All rights reserved. Copying, redistribution or resale is not allowed.
